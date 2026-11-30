@@ -318,6 +318,8 @@ providers, Code Mode, and calls through the Tool Search catalog are unchanged;
 declare `catalogMode: "direct-only"` to keep the tool directly visible. Omitting
 the property keeps the default behavior.
 
+On a personal Control UI turn, `toolContext.requesterProfile?.id` identifies the person who started the turn, even if their tab disconnects. It is attribution, not permission or the identity of someone who later steers the turn. `requesterSenderId` remains the transport sender; existing tool and resource permissions are unchanged.
+
 ### Owner-authorized continuations
 
 To participate when the exact parent resumes after an explicit `sessions_yield`,
@@ -479,6 +481,15 @@ that duration in the fallback warning without exposing raw error text. Return
 `partial: true` with a nonempty `results` array when usable partial results are
 available; the warning includes their count. These diagnostics do not turn an
 incomplete operation into a successful call.
+
+### Network-sourced results
+
+If your tool can return content from a network service, set
+`resultContentSource: "network"` on the tool object you pass to `api.registerTool`.
+With `defineToolPlugin`, set it on the object returned by `factory`. The static
+`tool({ execute })` declaration does not forward this field. Without the marker,
+OpenClaw does not classify the result as network-sourced for
+[curated memory writes](/concepts/memory-provenance#freeform-edits-and-quarantine).
 
 ## Deliver the reply directly
 

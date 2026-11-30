@@ -4,6 +4,7 @@ Documentation under `releases/`.
 
 Open only the entries relevant to the current request. Start with at most three documents.
 
+- [v2026.8.1: Maintenance changes (part 1 of 8)](../releases/2026.8.1/maintenance-changes-part-1.md)
 - [v2026.8.1: Maintenance changes (part 2 of 8)](../releases/2026.8.1/maintenance-changes-part-2.md)
 - [v2026.8.1: Maintenance changes (part 3 of 8)](../releases/2026.8.1/maintenance-changes-part-3.md)
 - [v2026.8.1: Maintenance changes (part 4 of 8)](../releases/2026.8.1/maintenance-changes-part-4.md)

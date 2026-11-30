@@ -23,15 +23,15 @@ Source revision and document count: [SOURCE.json](SOURCE.json).
 | [Diagnostics](_catalog/diagnostics.md) | Diagnostic flags and failure investigation | 1 |
 | [Gateway](_catalog/gateway.md) | Gateway configuration, operations, security, and networking | 162 |
 | [Help](_catalog/help.md) | Symptom-first troubleshooting and support | 43 |
-| [Install](_catalog/install.md) | Installation, updates, migration, deployment, and uninstall | 47 |
+| [Install](_catalog/install.md) | Installation, updates, migration, deployment, and uninstall | 48 |
 | [Maturity](_catalog/maturity.md) | Documentation under `maturity/` | 2 |
 | [Nodes](_catalog/nodes.md) | Mobile, desktop, and headless node capabilities | 25 |
 | [Platforms](_catalog/platforms.md) | Platform-specific setup and operation | 27 |
 | [Plugins](_catalog/plugins.md) | Plugin architecture, SDKs, and bundled integrations | 382 |
 | [Providers](_catalog/providers.md) | Model provider authentication and configuration | 105 |
 | [Refactor](_catalog/refactor.md) | Documentation under `refactor/` | 3 |
-| [Reference](_catalog/reference.md) | Documentation under `reference/` | 79 |
-| [Releases](_catalog/releases.md) | Documentation under `releases/` | 58 |
+| [Reference](_catalog/reference.md) | Documentation under `reference/` | 80 |
+| [Releases](_catalog/releases.md) | Documentation under `releases/` | 59 |
 | [Screens](_catalog/screens.md) | Documentation under `screens/` | 1 |
 | [Security](_catalog/security.md) | Threat models, hardening, and incident response | 13 |
 | [Specs](_catalog/specs.md) | Documentation under `specs/` | 2 |
