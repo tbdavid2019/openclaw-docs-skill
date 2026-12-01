@@ -19,6 +19,7 @@ Open only the entries relevant to the current request. Start with at most three 
 - [v2026.11.10](../releases/2026.11.10.md) — Deep Research with cited sources, the bundled Knowledge memory plugin, browser tab handoff, and improvements across every part of OpenClaw.
 - [v2026.11.11](../releases/2026.11.11.md) — Fixes for updates, Doctor recovery, models, messaging, memory, Web UI, automations, plugins, and security.
 - [v2026.11.12](../releases/2026.11.12.md) — Fixes for models, updates, messaging, memory, native apps, Web UI, automations, and security.
+- [v2026.11.13](../releases/2026.11.13.md) — Fixes for models, updates, messaging, Web UI, automations, plugins, memory, native apps, and security.
 - [v2026.11.2](../releases/2026.11.2.md) — Fixes for updates, scheduled reminders, chat and model connections.
 - [v2026.11.3](../releases/2026.11.3.md) — Fixes for update recovery, backup discovery, privacy and reliability.
 - [v2026.11.4](../releases/2026.11.4.md) — Fixes for updates, conversations, data recovery and privacy.
@@ -33,4 +34,3 @@ Open only the entries relevant to the current request. Start with at most three 
 - [v2026.8.1: Automations and Scheduling](../releases/2026.8.1/automations-and-scheduling.md)
 - [v2026.8.1: Browser and Computer Use](../releases/2026.8.1/browser-and-computer-use.md)
 - [v2026.8.1: Installation and Onboarding](../releases/2026.8.1/installation-and-onboarding.md)
-- [v2026.8.1: Maintainer and Internal Changes](../releases/2026.8.1/maintainer-and-internal-changes.md)

@@ -28,10 +28,10 @@ Source revision and document count: [SOURCE.json](SOURCE.json).
 | [Nodes](_catalog/nodes.md) | Mobile, desktop, and headless node capabilities | 25 |
 | [Platforms](_catalog/platforms.md) | Platform-specific setup and operation | 27 |
 | [Plugins](_catalog/plugins.md) | Plugin architecture, SDKs, and bundled integrations | 382 |
-| [Providers](_catalog/providers.md) | Model provider authentication and configuration | 105 |
+| [Providers](_catalog/providers.md) | Model provider authentication and configuration | 106 |
 | [Refactor](_catalog/refactor.md) | Documentation under `refactor/` | 3 |
 | [Reference](_catalog/reference.md) | Documentation under `reference/` | 80 |
-| [Releases](_catalog/releases.md) | Documentation under `releases/` | 59 |
+| [Releases](_catalog/releases.md) | Documentation under `releases/` | 60 |
 | [Screens](_catalog/screens.md) | Documentation under `screens/` | 1 |
 | [Security](_catalog/security.md) | Threat models, hardening, and incident response | 13 |
 | [Specs](_catalog/specs.md) | Documentation under `specs/` | 2 |
