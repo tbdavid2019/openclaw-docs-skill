@@ -5,6 +5,6 @@ Model provider authentication and configuration.
 Choose one section by its title range, then select at most three documents from it.
 
 - [Abliteration – GitHub Copilot](providers-01.md) — 30 documents.
-- [GMI Cloud – Ollama config recipes](providers-02.md) — 30 documents.
-- [Ollama configuration – Rerank (Decision models)](providers-03.md) — 30 documents.
-- [Runway – Z.AI](providers-04.md) — 16 documents.
+- [GMI Cloud – Ollama configuration](providers-02.md) — 30 documents.
+- [Ollama model discovery – Runway](providers-03.md) — 30 documents.
+- [SenseAudio – Z.AI](providers-04.md) — 15 documents.

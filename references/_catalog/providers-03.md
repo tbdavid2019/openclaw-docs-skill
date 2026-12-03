@@ -4,7 +4,6 @@ Model provider authentication and configuration.
 
 Open only the entries relevant to the current request. Start with at most three documents.
 
-- [Ollama configuration](../providers/ollama/configuration.md) — The basic, explicit, and custom base URL config shapes for the Ollama provider. Read when: You are writing the Ollama provider entry in your config; You want implicit discovery, a manual model list, or a custom base URL.
 - [Ollama model discovery](../providers/ollama/model-discovery.md) — How OpenClaw discovers Ollama models implicitly, plus narrow smoke tests. Read when: You want to know which models OpenClaw discovers and how; You need capability, reasoning, or cost detection rules; You want a narrow text or vision check that skips the agent tool surface.
 - [Ollama node-local inference](../providers/ollama/node-local-inference.md) — Delegate a bounded prompt to an Ollama model running on a paired node. Read when: You want an agent to run a model on a paired desktop or server node; You need the node pairing and approval steps for Ollama commands; You want to verify node commands without an agent turn.
 - [Ollama setup](../providers/ollama/setup.md) — Connect OpenClaw to Ollama: auth rules, onboarding, and cloud models through a local host. Read when: You are connecting OpenClaw to Ollama for the first time; You need the auth rules for local, LAN, remote, or cloud hosts; You want cloud and local models served through one Ollama host.
@@ -34,3 +33,4 @@ Open only the entries relevant to the current request. Start with at most three 
 - [Radius](../providers/radius.md) — Connect OpenClaw to Radius with browser sign-in or an organization API key. Read when: You want to use Radius models in OpenClaw; You need Radius authentication or model discovery help.
 - [Requesty](../providers/requesty.md) — Use Requesty's unified OpenAI-compatible router to access hundreds of models in OpenClaw. Read when: You want a single API key for many LLMs; You want to run models via Requesty in OpenClaw.
 - [Rerank (Decision models)](../providers/rerank.md) — Use any /rerank endpoint (vLLM, TEI, Infinity, Cohere, Jina, Voyage) as a Decision model. Read when: You already run a reranker and want to use it as a Decision model; You want a local, keyless Decision model for the Knowledge recall gate.
+- [Runway](../providers/runway.md) — Runway video generation setup in OpenClaw. Read when: You want to use Runway video generation in OpenClaw; You need the Runway API key/env setup; You want to make Runway the default video provider.

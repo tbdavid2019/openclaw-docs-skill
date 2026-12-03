@@ -28,9 +28,9 @@ Open only the entries relevant to the current request. Start with at most three 
 - [v2026.11.7](../releases/2026.11.7.md) — Changes to updates, messaging, models and session reliability.
 - [v2026.11.8](../releases/2026.11.8.md) — Reliability fixes across chats, updates, models, automations, apps, plugins, and the Web UI.
 - [v2026.11.9](../releases/2026.11.9.md) — Fixes for provider caching, Tool Search, Claude CLI, ACP replies, headed Chrome screenshots, and security.
+- [v2026.12.1](../releases/2026.12.1.md) — OpenClaw v2026.12.1 makes multi-step tasks faster, keeps chats lighter as you connect more apps and plugins, and brings ready-made agents with Templates.
 - [v2026.6.11](../releases/2026.6.11.md) — Reliability fixes for replies, sends, reconnects, model setup, sessions, and safer admin defaults.
 - [v2026.7.1](../releases/2026.7.1.md) — Major Control UI and onboarding overhauls, big iOS, Android, and macOS updates, expanded model support, and substantial Telegram, Slack, Discord, and Apple Messages improvements.
 - [v2026.8.1 (AKA OpenClaw 2.0)](../releases/2026.8.1.md) — A rebuilt web experience, simpler onboarding, stronger memory and session continuity, and a very large reliability pass across OpenClaw.
 - [v2026.8.1: Automations and Scheduling](../releases/2026.8.1/automations-and-scheduling.md)
 - [v2026.8.1: Browser and Computer Use](../releases/2026.8.1/browser-and-computer-use.md)
-- [v2026.8.1: Installation and Onboarding](../releases/2026.8.1/installation-and-onboarding.md)
