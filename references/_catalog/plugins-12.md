@@ -4,7 +4,6 @@ Plugin architecture, SDKs, and bundled integrations.
 
 Open only the entries relevant to the current request. Start with at most three documents.
 
-- [Sms plugin reference](../plugins/reference/sms.md) — Twilio SMS/MMS channel plugin for OpenClaw messages. Read when: You are installing, configuring, or auditing the sms plugin.
 - [StepFun plugin reference](../plugins/reference/stepfun.md) — Adds StepFun, StepFun Plan model provider support to OpenClaw. Read when: You are installing, configuring, or auditing the stepfun plugin.
 - [SubQ](../plugins/subq.md) — Use SubQ Snap for typed decisions, not chat completions. Read when: Configuring SubQ Snap as a decision model; Using the SubQ Decisions API from OpenClaw.
 - [Subq plugin reference](../plugins/reference/subq.md) — SubQ Snap typed decisions (not a conversational model). Read when: You are installing, configuring, or auditing the subq plugin.
@@ -34,3 +33,4 @@ Open only the entries relevant to the current request. Start with at most three 
 - [Visitor Access plugin reference](../plugins/reference/visitor-access.md) — Manage expiring visitor grants through one Cloudflare Access email policy. Read when: You are installing, configuring, or auditing the visitor-access plugin.
 - [vLLM plugin reference](../plugins/reference/vllm.md) — Adds vLLM model provider support to OpenClaw. Read when: You are installing, configuring, or auditing the vllm plugin.
 - [Voice call configuration](../plugins/voice-call/configuration.md) — Plugin config keys, the call owner, the config reference table, and session scope. Read when: You are setting up voice-call plugin config keys; You need the default for a voice-call config key; You are choosing how call sessions are scoped.
+- [Voice call plugin](../plugins/voice-call.md) — Place outbound and accept inbound voice calls via Twilio, Telnyx, or Plivo, with optional realtime voice and streaming transcription. Read when: You want to place an outbound voice call from OpenClaw; You are configuring or developing the voice-call plugin; You need realtime voice or streaming transcription on telephony.
