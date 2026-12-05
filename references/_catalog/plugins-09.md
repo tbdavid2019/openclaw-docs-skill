@@ -4,6 +4,7 @@ Plugin architecture, SDKs, and bundled integrations.
 
 Open only the entries relevant to the current request. Start with at most three documents.
 
+- [Onepassword plugin reference](../plugins/reference/onepassword.md) — 1Password SecretRef resolver and curated agent broker with approval policy and SQLite audit history. Read when: You are installing, configuring, or auditing the onepassword plugin.
 - [Onnx plugin reference](../plugins/reference/onnx.md) — Local typed decisions using pinned ONNX classifiers. Read when: You are installing, configuring, or auditing the onnx plugin.
 - [OpenAI plugin reference](../plugins/reference/openai.md) — Adds OpenAI model provider support to OpenClaw. Read when: You are installing, configuring, or auditing the openai plugin.
 - [OpenCode Go plugin reference](../plugins/reference/opencode-go.md) — Adds OpenCode Go model provider support to OpenClaw. Read when: You are installing, configuring, or auditing the opencode-go plugin.
@@ -33,4 +34,3 @@ Open only the entries relevant to the current request. Start with at most three 
 - [Plugin runtime compatibility](../plugins/runtime-compatibility.md) — Inspect plugin and dependency runtime hazards without activating the plugin. Read when: You are preparing a plugin for Node, Bun, or a compiled desktop host; An install reports a runtime compatibility warning.
 - [Plugin runtime config and utilities](../plugins/sdk-runtime/config-and-utilities.md) — Runtime config reads and writes, plus the shared process, error, and model-picker utilities. Read when: You are reading or writing OpenClaw config from plugin code; You need a shared process, error, or timing utility instead of a host import; You are wiring model-picker persistence or bot-loop protection.
 - [Plugin runtime Gateway and nodes](../plugins/sdk-runtime/gateway-and-nodes.md) — In-process Gateway requests, paired node invocation, and Gateway service events. Read when: You are calling another Gateway method from a trusted plugin; You are invoking or streaming to a command on a paired node; You are registering a long-lived Gateway service.
-- [Plugin runtime helpers](../plugins/sdk-runtime.md) — api.runtime -- the injected runtime helpers available to plugins. Read when: You need to call core helpers from a plugin (TTS, STT, image gen, web search, Gateway, subagent, nodes); You want to understand what api.runtime exposes; You are accessing config, agent, or media helpers from plugin code; You are implementing model-picker persistence in a channel plugin.
