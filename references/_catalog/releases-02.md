@@ -4,6 +4,8 @@ Documentation under `releases/`.
 
 Open only the entries relevant to the current request. Start with at most three documents.
 
+- [v2026.7.1](../releases/2026.7.1.md) — Major Control UI and onboarding overhauls, big iOS, Android, and macOS updates, expanded model support, and substantial Telegram, Slack, Discord, and Apple Messages improvements.
+- [v2026.8.1 (AKA OpenClaw 2.0)](../releases/2026.8.1.md) — A rebuilt web experience, simpler onboarding, stronger memory and session continuity, and a very large reliability pass across OpenClaw.
 - [v2026.8.1: Automations and Scheduling](../releases/2026.8.1/automations-and-scheduling.md)
 - [v2026.8.1: Browser and Computer Use](../releases/2026.8.1/browser-and-computer-use.md)
 - [v2026.8.1: Installation and Onboarding](../releases/2026.8.1/installation-and-onboarding.md)
@@ -32,5 +34,3 @@ Open only the entries relevant to the current request. Start with at most three 
 - [v2026.9.2](../releases/2026.9.2.md)
 - [v2026.9.3](../releases/2026.9.3.md) — Clean update recovery, faster session reconnects, live browser automation, revocable chat links, searchable meeting transcripts, and repository-backed cloud work.
 - [v2026.9.4](../releases/2026.9.4.md) — Plugin and skill discovery, visible skill learning, cloud-worker controls, GPT Image 2.5, and terminal questions.
-- [v2026.9.5](../releases/2026.9.5.md) — Atomic Updates, plugin hot reloading, conversation sharing, GPT Live, shared browser pages, conversation archiving, and guided specialist teams.
-- [v2026.9.6](../releases/2026.9.6.md) — Managed updates, restart recovery, complete 30-day Usage reporting, GitHub and remote workspace tools, live meeting notes, and new model choices.
