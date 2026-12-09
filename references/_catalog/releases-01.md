@@ -33,4 +33,4 @@ Open only the entries relevant to the current request. Start with at most three 
 - [v2026.12.3](../releases/2026.12.3.md) — Patch release with fixes for chats, messaging, updates and model connections.
 - [v2026.12.4](../releases/2026.12.4.md) — Patch release with fixes for chats, updates, model connections and scheduled work.
 - [v2026.12.5](../releases/2026.12.5.md) — Reliability, context management, and safeguards across OpenClaw.
-- [v2026.6.11](../releases/2026.6.11.md) — Reliability fixes for replies, sends, reconnects, model setup, sessions, and safer admin defaults.
+- [v2026.12.6](../releases/2026.12.6.md) — OpenClaw 2026.12.6 brings another substantial round of improvements focused on stability, efficiency and a smoother everyday experience.
