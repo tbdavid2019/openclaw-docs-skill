@@ -19,5 +19,8 @@
   },
   "dependencies": {
     "skills": "1.9.0"
+  },
+  "overrides": {
+    "tar": "^8.0.0"
   }
 }
