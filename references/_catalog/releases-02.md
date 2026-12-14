@@ -4,6 +4,7 @@ Documentation under `releases/`.
 
 Open only the entries relevant to the current request. Start with at most three documents.
 
+- [v2026.12.5](../releases/2026.12.5.md) — Reliability, context management, and safeguards across OpenClaw.
 - [v2026.12.6](../releases/2026.12.6.md) — OpenClaw 2026.12.6 brings another substantial round of improvements focused on stability, efficiency and a smoother everyday experience.
 - [v2026.12.7](../releases/2026.12.7.md) — Reliability and security fixes across updates, messaging, models, automations, plugins, and the Web UI, plus Google AI Ultra and Gemini subscription improvements.
 - [v2026.12.8](../releases/2026.12.8.md) — Reliability and security fixes across native apps, updates, models, the Web UI, messaging, plugins, and automations.
@@ -33,4 +34,3 @@ Open only the entries relevant to the current request. Start with at most three 
 - [v2026.8.1: Security and Privacy](../releases/2026.8.1/security-and-privacy.md)
 - [v2026.8.1: Skills](../releases/2026.8.1/skills.md)
 - [v2026.8.1: The New Web UI](../releases/2026.8.1/the-new-web-ui.md)
-- [v2026.8.1: Updates and Maintenance](../releases/2026.8.1/updates-and-maintenance.md)

@@ -26,12 +26,12 @@ Source revision and document count: [SOURCE.json](SOURCE.json).
 | [Install](_catalog/install.md) | Installation, updates, migration, deployment, and uninstall | 48 |
 | [Maturity](_catalog/maturity.md) | Documentation under `maturity/` | 2 |
 | [Nodes](_catalog/nodes.md) | Mobile, desktop, and headless node capabilities | 25 |
-| [Platforms](_catalog/platforms.md) | Platform-specific setup and operation | 27 |
+| [Platforms](_catalog/platforms.md) | Platform-specific setup and operation | 29 |
 | [Plugins](_catalog/plugins.md) | Plugin architecture, SDKs, and bundled integrations | 382 |
 | [Providers](_catalog/providers.md) | Model provider authentication and configuration | 106 |
 | [Refactor](_catalog/refactor.md) | Documentation under `refactor/` | 3 |
 | [Reference](_catalog/reference.md) | Documentation under `reference/` | 80 |
-| [Releases](_catalog/releases.md) | Documentation under `releases/` | 70 |
+| [Releases](_catalog/releases.md) | Documentation under `releases/` | 71 |
 | [Screens](_catalog/screens.md) | Documentation under `screens/` | 1 |
 | [Security](_catalog/security.md) | Threat models, hardening, and incident response | 13 |
 | [Specs](_catalog/specs.md) | Documentation under `specs/` | 2 |
