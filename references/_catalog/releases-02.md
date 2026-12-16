@@ -4,11 +4,13 @@ Documentation under `releases/`.
 
 Open only the entries relevant to the current request. Start with at most three documents.
 
+- [v2026.12.3](../releases/2026.12.3.md) — Patch release with fixes for chats, messaging, updates and model connections.
+- [v2026.12.4](../releases/2026.12.4.md) — Patch release with fixes for chats, updates, model connections and scheduled work.
 - [v2026.12.5](../releases/2026.12.5.md) — Reliability, context management, and safeguards across OpenClaw.
-- [v2026.12.6](../releases/2026.12.6.md) — OpenClaw 2026.12.6 brings another substantial round of improvements focused on stability, efficiency and a smoother everyday experience.
+- [v2026.12.6](../releases/2026.12.6.md) — OpenClaw 2026.12.6 improves recovery after interruptions, makes scheduled tasks more reliable and reduces unnecessary work in the background.
 - [v2026.12.7](../releases/2026.12.7.md) — Reliability and security fixes across updates, messaging, models, automations, plugins, and the Web UI, plus Google AI Ultra and Gemini subscription improvements.
 - [v2026.12.8](../releases/2026.12.8.md) — Reliability and security fixes across native apps, updates, models, the Web UI, messaging, plugins, and automations.
-- [v2026.12.9](../releases/2026.12.9.md) — OpenClaw 2026.12.9 brings local app pages with permanent portals, steering during eligible long command waits, original-request continuation after supported plugin setup, worker questions in the requesting chat, and a structured compaction update with migration steps, alongside broad reliability and security fixes.
+- [v2026.12.9](../releases/2026.12.9.md) — OpenClaw 2026.12.9 improves setup, updates and security. You can keep dashboards close at hand and answer questions without switching chats.
 - [v2026.6.11](../releases/2026.6.11.md) — Reliability fixes for replies, sends, reconnects, model setup, sessions, and safer admin defaults.
 - [v2026.7.1](../releases/2026.7.1.md) — Major Control UI and onboarding overhauls, big iOS, Android, and macOS updates, expanded model support, and substantial Telegram, Slack, Discord, and Apple Messages improvements.
 - [v2026.8.1 (AKA OpenClaw 2.0)](../releases/2026.8.1.md) — A rebuilt web experience, simpler onboarding, stronger memory and session continuity, and a very large reliability pass across OpenClaw.
@@ -32,5 +34,3 @@ Open only the entries relevant to the current request. Start with at most three 
 - [v2026.8.1: Plugins and Integrations](../releases/2026.8.1/plugins-and-integrations.md)
 - [v2026.8.1: Quality-of-Life Improvements](../releases/2026.8.1/quality-of-life-improvements.md)
 - [v2026.8.1: Security and Privacy](../releases/2026.8.1/security-and-privacy.md)
-- [v2026.8.1: Skills](../releases/2026.8.1/skills.md)
-- [v2026.8.1: The New Web UI](../releases/2026.8.1/the-new-web-ui.md)

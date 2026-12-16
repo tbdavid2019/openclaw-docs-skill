@@ -31,6 +31,6 @@ Open only the entries relevant to the current request. Start with at most three 
 - [v2026.12.1](../releases/2026.12.1.md) — OpenClaw v2026.12.1 makes multi-step tasks faster, keeps chats lighter as you connect more apps and plugins, and brings ready-made agents with Templates.
 - [v2026.12.10](../releases/2026.12.10.md) — GPT-6.3 Astra fixes for ChatGPT subscriptions, context windows, speed selection, and audio transcription, plus Persistent reasoning.
 - [v2026.12.11](../releases/2026.12.11.md) — Stability fixes for chats, updates, model selection, messaging, and automations, plus more reliable plugin and sandbox setup.
+- [v2026.12.12](../releases/2026.12.12.md) — More reliable agent collaboration, better memory for long conversations and more dependable messaging and automations.
+- [v2026.12.13](../releases/2026.12.13.md) — Fixes for interrupted chats, Gateway updates, model settings, and notifications from scheduled tasks.
 - [v2026.12.2](../releases/2026.12.2.md) — Reliability fixes across updates, long chats, memory, and model sign-ins, plus expanded Gemini, MiniMax, Z.AI, and Antigravity model and media support.
-- [v2026.12.3](../releases/2026.12.3.md) — Patch release with fixes for chats, messaging, updates and model connections.
-- [v2026.12.4](../releases/2026.12.4.md) — Patch release with fixes for chats, updates, model connections and scheduled work.
