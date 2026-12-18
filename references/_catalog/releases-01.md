@@ -33,4 +33,4 @@ Open only the entries relevant to the current request. Start with at most three 
 - [v2026.12.11](../releases/2026.12.11.md) — Stability fixes for chats, updates, model selection, messaging, and automations, plus more reliable plugin and sandbox setup.
 - [v2026.12.12](../releases/2026.12.12.md) — More reliable agent collaboration, better memory for long conversations and more dependable messaging and automations.
 - [v2026.12.13](../releases/2026.12.13.md) — Fixes for interrupted chats, Gateway updates, model settings, and notifications from scheduled tasks.
-- [v2026.12.2](../releases/2026.12.2.md) — Reliability fixes across updates, long chats, memory, and model sign-ins, plus expanded Gemini, MiniMax, Z.AI, and Antigravity model and media support.
+- [v2026.12.14](../releases/2026.12.14.md) — Fixes for chats that stall, missing attachments, unexpected model switches, and Gateway restarts.

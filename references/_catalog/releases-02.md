@@ -4,6 +4,7 @@ Documentation under `releases/`.
 
 Open only the entries relevant to the current request. Start with at most three documents.
 
+- [v2026.12.2](../releases/2026.12.2.md) — Reliability fixes across updates, long chats, memory, and model sign-ins, plus expanded Gemini, MiniMax, Z.AI, and Antigravity model and media support.
 - [v2026.12.3](../releases/2026.12.3.md) — Patch release with fixes for chats, messaging, updates and model connections.
 - [v2026.12.4](../releases/2026.12.4.md) — Patch release with fixes for chats, updates, model connections and scheduled work.
 - [v2026.12.5](../releases/2026.12.5.md) — Reliability, context management, and safeguards across OpenClaw.
@@ -33,4 +34,3 @@ Open only the entries relevant to the current request. Start with at most three 
 - [v2026.8.1: Other Bug Fixes](../releases/2026.8.1/other-bug-fixes.md)
 - [v2026.8.1: Plugins and Integrations](../releases/2026.8.1/plugins-and-integrations.md)
 - [v2026.8.1: Quality-of-Life Improvements](../releases/2026.8.1/quality-of-life-improvements.md)
-- [v2026.8.1: Security and Privacy](../releases/2026.8.1/security-and-privacy.md)

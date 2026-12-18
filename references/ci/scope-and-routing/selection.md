@@ -77,12 +77,14 @@ between the two groups. Non-TypeScript guards and hourly/manual/release commands
 retain their existing execution owners.
 
 Canonical PRs with CI test-planner changes and root test files can select their
-compiler graphs without dropping the full guard checks required by tooling
-changes. Selection includes every compiler graph that consumes a changed file.
+compiler graphs while retaining full tooling guards. Selection includes every
+compiler graph that consumes a changed file.
 Declaration, configuration, other script, missing-file and incomplete-inventory
 inputs retain full type checks. This tooling optimization is disabled when full
 extension lint is forced. Hourly, manual and release validation keep their
 existing coverage.
+
+Native Bun qualification hash refreshes skip code lint; uncertain changes retain full lint.
 
 Kysely guardrails run in the parallel source-check row when TypeScript under `src/`,
 `extensions/`, or `packages/` changes. Two raw-SQL boundary violations reached
@@ -243,7 +245,7 @@ retained legacy installer's swap behavior, which the candidate's resident
 updater does not use; those modes are removed.
 
 After the Docker cell, the same job reuses its verified candidate tarball for the
-[native systemd survivor flow](/help/testing-updates-plugins#native-systemd-update-matrix),
+[native systemd survivor flow](https://github.com/openclaw/openclaw/blob/main/contributing/help/testing-updates-plugins.md#native-systemd-update-matrix),
 initially against published `2026.10.9`. Its separate fifteen-minute step requires
 the installed updater to replace and verify the real user service, preserve the
 shared survivor seed, and stop the owned service after proof. It adds no runner
@@ -277,7 +279,7 @@ Runs without recognized admission metadata are logged no-ops: they neither publi
 
 The iOS, macOS, and both shared OpenClawKit Periphery scans use Xcode 27 on GitHub-hosted `xcode-27`. Each selected platform builds one compiler index for its app and shared-kit scans, preserving their separate scan policies, reports, and enforcement. Periphery remains pinned to 3.8.0, with native compatibility required across all four consumers when its toolchain changes.
 
-- **SQLite worker ratchets** compute the complete current and historical call inventories. Credential-writer authority is validated on current sources, including staged checks; the historical comparison supplies counts without computing discarded credential diagnostics. Exact literal command values come from the AST, while aliases and expressions retain semantic resolution. Each analysis reuses immutable compiler aliases, selects namespace candidates by guarded declaration identity after binding preparation, and avoids empty compiler queries. Receiver locations use per-source compiler batches. PR, hourly, and release coverage and runner routing are unchanged.
+- **SQLite worker checks** validate compatibility boundaries and credential writers against current sources. Use `pnpm check:database-workers --staged` to check the index instead.
 - **CI workflow edits** validate the Node CI graph and workflow linting on PRs. Windows proof is deferred with the other platform jobs listed above. Workflow edits do not force Android native builds by themselves; those stay scoped to platform source changes.
 - **Native PR tooling** retains its Darwin suites for wrapper, runner, and macOS packaging inputs. Changes only to the SQLite compatibility analyzer and its tests, or to `test/vitest/**/*.test.ts` files, do not select this separate workflow. Vitest helpers and configuration still select it. The runtime dependency guard requires restoring triggers if an excluded file becomes a native tooling dependency; mixed changes still select Darwin when any native input changes.
 - **Native inputs beside Node changes** retain the platform checks admitted by their event tier and the Node tests that own, directly import, or explicitly watch those inputs. Native-only inputs do not request the complete Node inventory. Swift-only changes in recognized native trees also skip browser-owner graph scans; mixed changes and shared data resources retain normal selection. Independent static compiler and boundary checks retain their existing selection.
@@ -357,15 +359,15 @@ unchanged; no new PR trigger is added. Installer-owned Node tests still opt in
 through the changed-source and direct-test owners. This is an existing timing
 exception to hourly main coverage, not a new hourly install proof.
 
-`test/scripts/ci-workflow-planning.test.ts` checks proof-tier selection for PR,
+`test/scripts/ci-workflow-planning.capacity.test.ts` checks proof-tier selection for PR,
 main-push, ordinary manual, and PR-fallback events. The Docker scheduler guard in
 `test/scripts/ci-workflow-guards.test.ts`
 asserts that the selected `docker_seed_lanes` inventory reaches
 `pnpm test:docker:all` through `OPENCLAW_DOCKER_ALL_LANES`, and its release-child
 guard verifies that `normal_ci` dispatches `ci.yml` against the exact target.
 `test/scripts/ci-workflow-evidence.test.ts` owns QA protocol, evidence-reader,
-and maturity handoff checks. Fast CI-routing and cache warming include all three
-files when their owners select them; YAML action-pinning checks retain their
+and maturity handoff checks. Fast CI-routing and cache warming include these guards and four planning
+files when selected; YAML action-pinning checks retain their
 original guard owner. The Node planner tests separately assert that hourly main
 and Full Release Validation retain moved PR-exempt files, while the existing
 named process-proof exclusions remain outside ordinary PR execution.

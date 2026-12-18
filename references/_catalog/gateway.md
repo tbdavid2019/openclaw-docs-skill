@@ -7,6 +7,6 @@ Choose one section by its title range, then select at most three documents from 
 - [1Password – Configuration — agent models](gateway-01.md) — 30 documents.
 - [Configuration — agent runtime and CLI backends – Configuration — workplace chat channels](gateway-02.md) — 30 documents.
 - [Crabbox backend – Gateway service and process](gateway-03.md) — 30 documents.
-- [Gateway, service, and security checks – Prometheus metrics](gateway-04.md) — 30 documents.
-- [Prompt injection – Tool and agent permissions](gateway-05.md) — 30 documents.
-- [Tools invoke API – Workspace tips and Dreams UI actions](gateway-06.md) — 12 documents.
+- [Gateway, service, and security checks – Prometheus metric catalog](gateway-04.md) — 30 documents.
+- [Prometheus metrics – Tailscale](gateway-05.md) — 30 documents.
+- [Tool and agent permissions – Workspace tips](gateway-06.md) — 13 documents.

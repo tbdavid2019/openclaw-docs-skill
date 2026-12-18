@@ -19,22 +19,22 @@ Source revision and document count: [SOURCE.json](SOURCE.json).
 | [Channels](_catalog/channels.md) | Messaging channel setup, routing, and troubleshooting | 110 |
 | [Ci](_catalog/ci.md) | Documentation under `ci/` | 20 |
 | [Cli](_catalog/cli.md) | Exact OpenClaw CLI command reference | 103 |
-| [Concepts](_catalog/concepts.md) | Architecture, agents, sessions, memory, models, and routing | 83 |
+| [Concepts](_catalog/concepts.md) | Architecture, agents, sessions, memory, models, and routing | 82 |
 | [Diagnostics](_catalog/diagnostics.md) | Diagnostic flags and failure investigation | 1 |
-| [Gateway](_catalog/gateway.md) | Gateway configuration, operations, security, and networking | 162 |
-| [Help](_catalog/help.md) | Symptom-first troubleshooting and support | 43 |
-| [Install](_catalog/install.md) | Installation, updates, migration, deployment, and uninstall | 48 |
+| [Gateway](_catalog/gateway.md) | Gateway configuration, operations, security, and networking | 163 |
+| [Help](_catalog/help.md) | Symptom-first troubleshooting and support | 24 |
+| [Install](_catalog/install.md) | Installation, updates, migration, deployment, and uninstall | 47 |
 | [Maturity](_catalog/maturity.md) | Documentation under `maturity/` | 2 |
 | [Nodes](_catalog/nodes.md) | Mobile, desktop, and headless node capabilities | 25 |
 | [Platforms](_catalog/platforms.md) | Platform-specific setup and operation | 29 |
-| [Plugins](_catalog/plugins.md) | Plugin architecture, SDKs, and bundled integrations | 382 |
-| [Providers](_catalog/providers.md) | Model provider authentication and configuration | 106 |
+| [Plugins](_catalog/plugins.md) | Plugin architecture, SDKs, and bundled integrations | 350 |
+| [Providers](_catalog/providers.md) | Model provider authentication and configuration | 107 |
 | [Refactor](_catalog/refactor.md) | Documentation under `refactor/` | 3 |
-| [Reference](_catalog/reference.md) | Documentation under `reference/` | 80 |
-| [Releases](_catalog/releases.md) | Documentation under `releases/` | 73 |
+| [Reference](_catalog/reference.md) | Documentation under `reference/` | 62 |
+| [Releases](_catalog/releases.md) | Documentation under `releases/` | 74 |
 | [Screens](_catalog/screens.md) | Documentation under `screens/` | 1 |
 | [Security](_catalog/security.md) | Threat models, hardening, and incident response | 13 |
 | [Specs](_catalog/specs.md) | Documentation under `specs/` | 2 |
 | [Start](_catalog/start.md) | Getting started, onboarding, and setup | 21 |
-| [Tools](_catalog/tools.md) | Agent tools, browser, exec, web, skills, and permissions | 113 |
+| [Tools](_catalog/tools.md) | Agent tools, browser, exec, web, skills, and permissions | 112 |
 | [Web](_catalog/web.md) | Control UI, dashboard, WebChat, and TUI | 20 |
