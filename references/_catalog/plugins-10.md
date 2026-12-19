@@ -4,7 +4,6 @@ Plugin architecture, SDKs, and bundled integrations.
 
 Open only the entries relevant to the current request. Start with at most three documents.
 
-- [Plugin SDK tools and commands](../plugins/sdk-overview/tools-and-commands.md) — Registering agent tools, custom commands, node-host commands, and widget presenters. Read when: You are registering an agent tool or a custom command; You are exposing a node-host command as an agent tool; You are registering a widget presenter or Computer Use provider.
 - [Plugin setup and config](../plugins/sdk-setup.md) — Setup wizards, setup-entry.ts, config schemas, and package.json metadata. Read when: You are adding a setup wizard to a plugin; You need to understand setup-entry.ts vs index.ts; You are defining plugin config schemas or package.json openclaw metadata.
 - [Plugin testing](../plugins/sdk-testing.md) — Testing utilities and patterns for OpenClaw plugins. Read when: You are writing tests for a plugin; You need test utilities from the plugin SDK; You want to understand contract tests for bundled plugins.
 - [Policy plugin reference](../plugins/reference/policy.md) — Adds policy-backed doctor checks for workspace conformance. Read when: You are installing, configuring, or auditing the policy plugin.
@@ -29,8 +28,9 @@ Open only the entries relevant to the current request. Start with at most three 
 - [Removed surfaces and replacements](../plugins/sdk-migration/removed-surfaces.md) — Removed SDK surfaces and the replacement for each removed or deprecated API. Read when: A removed export, hook, or manifest field is breaking your plugin; You need the replacement for a specific legacy API.
 - [Requesty plugin reference](../plugins/reference/requesty.md) — Adds Requesty model provider support to OpenClaw. Read when: You are installing, configuring, or auditing the requesty plugin.
 - [Rerank plugin reference](../plugins/reference/rerank.md) — Use any /rerank endpoint as a Decision model. Read when: You are installing, configuring, or auditing the rerank plugin.
-- [Research adapters](../plugins/research-adapters.md) — Versioned managed-research adapters over existing plugin RPC. Read when: Implementing or qualifying a managed research provider.
 - [Run Codex on another machine](../plugins/codex-harness/placement.md) — Place Codex native execution on a paired device or a cloud worker. Read when: You want Codex commands to run on another machine; You are approving the Codex node exec-server command; You are placing a Codex session on a cloud worker.
 - [Runway plugin reference](../plugins/reference/runway.md) — Adds video generation provider support. Read when: You are installing, configuring, or auditing the runway plugin.
 - [SearXNG plugin reference](../plugins/reference/searxng.md) — Adds web search provider support. Read when: You are installing, configuring, or auditing the searxng plugin.
 - [Senseaudio plugin reference](../plugins/reference/senseaudio.md) — Adds media understanding provider support. Read when: You are installing, configuring, or auditing the senseaudio plugin.
+- [Session Share plugin](../plugins/session-share.md) — Share selected OpenClaw sessions through paired nodes or outbound Gateway reads. Read when: Sharing personal OpenClaw sessions with a team Gateway; Pairing a node that exposes only session listings and transcripts; Configuring attribution for sessions from another Gateway.
+- [SGLang plugin reference](../plugins/reference/sglang.md) — Adds SGLang model provider support to OpenClaw. Read when: You are installing, configuring, or auditing the sglang plugin.

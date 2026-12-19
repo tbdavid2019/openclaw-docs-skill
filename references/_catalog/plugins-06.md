@@ -4,7 +4,6 @@ Plugin architecture, SDKs, and bundled integrations.
 
 Open only the entries relevant to the current request. Start with at most three documents.
 
-- [Kie plugin reference](../plugins/reference/kie.md) — Adds Kie model provider support to OpenClaw. Read when: You are installing, configuring, or auditing the kie plugin.
 - [Kilocode plugin reference](../plugins/reference/kilocode.md) — Adds Kilocode model provider support to OpenClaw. Read when: You are installing, configuring, or auditing the kilocode plugin.
 - [Kimi plugin reference](../plugins/reference/kimi.md) — Adds Kimi, Kimi Code, Kimi Coding model provider support to OpenClaw. Read when: You are installing, configuring, or auditing the kimi plugin.
 - [Knowledge](../plugins/knowledge.md) — Knowledge: an evidence-backed Markdown vault, memory provider, Scribes, and Control UI explorer for OpenClaw agents. Read when: You want agents to remember decisions, preferences, people, and projects with retained source evidence; You are choosing between memory-core, memory-wiki, and Knowledge; You are enabling or configuring the bundled knowledge plugin; You are sharing one knowledge store between several agents.
@@ -34,3 +33,4 @@ Open only the entries relevant to the current request. Start with at most three 
 - [Logbook plugin](../plugins/logbook.md) — Optional automatic work journal built from periodic screen snapshots. Read when: You want a Dayflow-style timeline of your day in the Control UI; You are enabling or configuring the bundled Logbook plugin; You want standup summaries or day recall grounded in screen activity.
 - [LongCat plugin reference](../plugins/reference/longcat.md) — OpenClaw LongCat provider plugin. Read when: You are installing, configuring, or auditing the longcat plugin.
 - [Manage plugins](../plugins/manage-plugins.md) — Manage OpenClaw plugins from the Control UI or CLI. Read when: You want to browse, configure, enable, disable, or reload plugins in the Control UI; You want quick plugin list, install, update, inspect, or uninstall examples; You want to choose a plugin install source; You want the right reference for publishing plugin packages.
+- [Manifest capability fields](../plugins/manifest/capabilities.md) — Manifest capability ownership, tool availability metadata, and activation planning. Read when: You are declaring which capabilities your plugin owns; You want core to skip importing your runtime to find a tool; You are tuning when the activation planner loads your plugin.
